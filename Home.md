@@ -7,5 +7,7 @@ Terrícolas is a mobile application that aims to reduce environmental pollution.
 
 ## Autores:
  1.1 Maria Clara Arango Correa
+
  1.2 Cindy Yuliana Garcia
+
  1.3 Mateo Rodriguez salazar
