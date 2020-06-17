@@ -5,7 +5,7 @@ Terrícolas es una aplicación móvil que tiene como propósito disminuir la con
 ## Abstract
 Terrícolas is a mobile application that aims to reduce environmental pollution. In this users actively interact with each other creating support communities where people will agree to visit affected areas of  Medellín with the aim of collecting garbage or debris. There are sections of tips and environmental news to keep users informed of the situation in which the country is located.
 
-Autores:
+## Autores:
  1.1 Maria Clara Arango Correa
  1.2 Cindy Yuliana Garcia
  1.3 Mateo Rodriguez salazar
