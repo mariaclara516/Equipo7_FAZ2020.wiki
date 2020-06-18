@@ -6,3 +6,8 @@ La aplicación móvil “TERRICOLAS” será para el cuidado del medio ambiente 
 El usuario tendrá su propio perfil donde estará su información más importante, se darán noticias ambientales, se indicará el progreso que hemos tenido, tips, consejos verdes, se brindará una geolocalización y se medirá el nivel de contaminación donde te encuentres
  Concientizando, reforzando y motivando a tener más cultura ciudadana.
 
+
+# Visión
+
+Terrícolas es una organización con fines sociales fundamentales en defensa y protección del medio ambiente, donde se realizaran salidas de recogidas con voluntarios que quieran participar en la limpieza de una zona afectada de la ciudad de Medellín, es una plataforma  móvil que beneficia a nuestra comunidad y el ecosistema donde cada persona podrá interactuar y poner su granito de arena para hacer del mundo un lugar mejor.
+
