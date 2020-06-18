@@ -11,4 +11,4 @@ El usuario tendrá su propio perfil donde estará su información más important
 
 Terrícolas es una organización con fines sociales fundamentales en defensa y protección del medio ambiente, donde se realizaran salidas de recogidas con voluntarios que quieran participar en la limpieza de una zona afectada de la ciudad de Medellín, es una plataforma  móvil que beneficia a nuestra comunidad y el ecosistema donde cada persona podrá interactuar y poner su granito de arena para hacer del mundo un lugar mejor.
 
-https://1.bp.blogspot.com/-dKKNje-G9is/XuuPqkKTaeI/AAAAAAAAAC8/bQeArxJdDDgEwRH1QFcEDnGgR96Z5jslQCK4BGAsYHg/w625-h408/Captura.PNG
+![](https://1.bp.blogspot.com/-0_XkJBuzu00/XuuUGeg6yUI/AAAAAAAAADk/sZgAXmj4jborAUh_hEc0xV8SqCkXpjs1wCK4BGAsYHg/w625-h408/Captura.PNG)
