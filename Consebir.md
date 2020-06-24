@@ -7,15 +7,15 @@ El usuario tendrá su propio perfil donde estará su información más important
  Concientizando, reforzando y motivando a tener más cultura ciudadana.
 
 
-# Visión
+## Visión
 
 Terrícolas es una organización con fines sociales fundamentales en defensa y protección del medio ambiente, donde se realizaran salidas de recogidas con voluntarios que quieran participar en la limpieza de una zona afectada de la ciudad de Medellín, es una plataforma  móvil que beneficia a nuestra comunidad y el ecosistema donde cada persona podrá interactuar y poner su granito de arena para hacer del mundo un lugar mejor.
 
-# Misión
+##  Misión
 
 Terrícolas ayudara a que la calidad del medio ambiente mejore en la ciudad de Medellín, haremos salidas con voluntarios para recoger basuras, escombros o desechos y así poder ayudar a las zonas más afectadas de la cuidad, se realizarán campañas de reciclaje que podemos tener en nuestras casas y daremos tips que las personas podrán poner en practica todos los días.
 
-# Alcance
+##  Alcance
 
 La aplicación móvil “TERRÍCOLAS” será para el cuidado del medio ambiente en la cual las personas puedan interactuar activamente, Creando comunidades de apoyo donde se realizarán actividades para ir a una zona afectada de Medellín y recoger basuras, escombros o desechos.
 El usuario tendrá su propio perfil donde estará su información más importante, se darán noticias ambientales, se indicará el progreso que hemos tenido, tips, consejos verdes, se brindará una geolocalización y se medirá el nivel de contaminación donde te encuentres
@@ -23,7 +23,7 @@ El usuario tendrá su propio perfil donde estará su información más important
 
 
 
-# Diagrama de espina de pescado
+##  Diagrama de espina de pescado
 
 ![](https://1.bp.blogspot.com/-0_XkJBuzu00/XuuUGeg6yUI/AAAAAAAAADk/sZgAXmj4jborAUh_hEc0xV8SqCkXpjs1wCK4BGAsYHg/w625-h408/Captura.PNG)
 
