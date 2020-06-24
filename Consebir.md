@@ -11,6 +11,10 @@ El usuario tendrá su propio perfil donde estará su información más important
 
 Terrícolas es una organización con fines sociales fundamentales en defensa y protección del medio ambiente, donde se realizaran salidas de recogidas con voluntarios que quieran participar en la limpieza de una zona afectada de la ciudad de Medellín, es una plataforma  móvil que beneficia a nuestra comunidad y el ecosistema donde cada persona podrá interactuar y poner su granito de arena para hacer del mundo un lugar mejor.
 
+# Misión
+
+Terrícolas ayudara a que la calidad del medio ambiente mejore en la ciudad de Medellín, haremos salidas con voluntarios para recoger basuras, escombros o desechos y así poder ayudar a las zonas más afectadas de la cuidad, se realizarán campañas de reciclaje que podemos tener en nuestras casas y daremos tips que las personas podrán poner en practica todos los días.
+
 
 # Diagrama de espina de pescado
 
