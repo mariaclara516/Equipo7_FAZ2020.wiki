@@ -16,5 +16,4 @@ Terrícolas es una organización con fines sociales fundamentales en defensa y p
 
 ![](https://1.bp.blogspot.com/-0_XkJBuzu00/XuuUGeg6yUI/AAAAAAAAADk/sZgAXmj4jborAUh_hEc0xV8SqCkXpjs1wCK4BGAsYHg/w625-h408/Captura.PNG)
 
-
-https://1.bp.blogspot.com/-6Omper9NvXw/XvNTLYozvQI/AAAAAAAAAEk/PIg8coCzlkUNMUboSOr_vAJPu1A6QoO2QCK4BGAsYHg/w625-h255/Captura.PNG
+![](https://1.bp.blogspot.com/-6Omper9NvXw/XvNTLYozvQI/AAAAAAAAAEk/PIg8coCzlkUNMUboSOr_vAJPu1A6QoO2QCK4BGAsYHg/w625-h255/Captura.PNG)
