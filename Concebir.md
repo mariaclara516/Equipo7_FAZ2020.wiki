@@ -6,6 +6,18 @@ La aplicación móvil “TERRICOLAS” será para el cuidado del medio ambiente 
 El usuario tendrá su propio perfil donde estará su información más importante, se darán noticias ambientales, se indicará el progreso que hemos tenido, tips, consejos verdes, se brindará una geolocalización y se medirá el nivel de contaminación donde te encuentres
  Concientizando, reforzando y motivando a tener más cultura ciudadana.
 
+## Descripción del problema
+
+En los últimos años la contaminación ha incrementado potencialmente gracias a las diferentes actividades creadas por el hombre, como; tala excesiva de árboles, uso excesivo de vehículos u otros tipos de transportes y la combustión de fósiles… entro otros. 
+La ciudad más afectada de Colombia ha sido Medellín que no es solo la cuidad más automotora de país sino de todo Latinoamérica, se estima que de 1.000 habitantes 343 personas utilizan carros y motos, pero las cifra puede variar dependiendo de la zona en la que nos encontremos.
+Como consecuencia hay problemas de salud, contaminación de la fauna y la flora, problemas de clima y debilitamiento de la capa de ozono.
+
+## Objetivo
+
+Terrícolas será una aplicación creada para ayudar y disminuir la contaminación ambiental, donde cada persona podrá expresar sus conocimientos y habilidades, motivando y transformando el mundo un lugar mejor.
+Se realizarán salidas de recogidas con los voluntarios que quieran participar en el proceso de limpieza de algunas de las zonas con más acumulación de escombros o desechos. Se te brindara una geolocalización donde se te mostrara con puntos rojos las zonas más afectadas y con puntos verdes las zonas más limpias de la cuidad.
+Se detectarán los problemas y se darán soluciones donde las comunidades podrán ponerlas en práctica. 
+
 
 ## Visión
 
