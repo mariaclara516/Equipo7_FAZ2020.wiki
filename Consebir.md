@@ -1,4 +1,4 @@
-# Alcance
+##  Alcance
 
 
 La aplicación móvil “TERRICOLAS” será para el cuidado del medio ambiente en la cual las personas puedan interactuar activamente, Creando comunidades de apoyo donde se realizarán actividades para ir a una zona afectada de Medellín y recoger basuras, escombros o desechos.
