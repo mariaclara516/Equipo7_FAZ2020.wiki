@@ -1,4 +1,4 @@
-# Terrícolas 
+# TERRÍCOLAS
 ## Resumen 
 Terrícolas es una aplicación móvil que tiene como propósito disminuir la contaminación ambiental. En esta los usuarios interinaran activamente entre ellos creando comunidades de apoyo donde se pondrán de acuerdo para visitar zonas afectadas de Medellín con el objetivo de recoger basuras, escombros o desechos. Se encuentran secciones de consejos y noticias ambientales para así mantener informados a los usuarios de la situación en la que se encuentra el país.
 
