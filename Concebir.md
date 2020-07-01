@@ -1,5 +1,9 @@
-##  Alcance
+##  Diagrama de espina de pescado
 
+![](https://1.bp.blogspot.com/-0_XkJBuzu00/XuuUGeg6yUI/AAAAAAAAADk/sZgAXmj4jborAUh_hEc0xV8SqCkXpjs1wCK4BGAsYHg/w625-h408/Captura.PNG)
+
+
+##  Alcance
 
 La aplicación móvil “TERRICOLAS” será para el cuidado del medio ambiente en la cual las personas puedan interactuar activamente, Creando comunidades de apoyo donde se realizarán actividades para ir a una zona afectada de Medellín y recoger basuras, escombros o desechos.
 
@@ -28,9 +32,6 @@ Terrícolas es una organización con fines sociales fundamentales en defensa y p
 Terrícolas ayudara a que la calidad del medio ambiente mejore en la ciudad de Medellín, haremos salidas con voluntarios para recoger basuras, escombros o desechos y así poder ayudar a las zonas más afectadas de la cuidad, se realizarán campañas de reciclaje que podemos tener en nuestras casas y daremos tips que las personas podrán poner en practica todos los días.
 
 
-##  Diagrama de espina de pescado
-
-![](https://1.bp.blogspot.com/-0_XkJBuzu00/XuuUGeg6yUI/AAAAAAAAADk/sZgAXmj4jborAUh_hEc0xV8SqCkXpjs1wCK4BGAsYHg/w625-h408/Captura.PNG)
 
 ## Identificación de interesados 
 
