@@ -30,4 +30,4 @@ Terrícolas ayudara a que la calidad del medio ambiente mejore en la ciudad de M
 
 ## Identificación de interesados 
 
-![](https://1.bp.blogspot.com/-6Omper9NvXw/XvNTLYozvQI/AAAAAAAAAEk/PIg8coCzlkUNMUboSOr_vAJPu1A6QoO2QCK4BGAsYHg/w625-h255/Captura.PNG)
+![](https://1.bp.blogspot.com/-hNGYmyv6ZzA/Xv7dJweIRmI/AAAAAAAAAHU/6hJQy9in3Kon6m1ycfjTBPwIKI3pX-79QCK4BGAsYHg/w500-h189/Captura_2.PNG)
