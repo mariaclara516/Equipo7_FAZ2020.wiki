@@ -1,6 +1,6 @@
 ##  Diagrama de espina de pescado
 
-![](https://1.bp.blogspot.com/-wZd6QthFqOQ/Xv7EvGH41uI/AAAAAAAAAGg/aJNGnffWRasCk2oke_WocsoqgjGI2C-QwCK4BGAsYHg/w625-h319/Captura_1.PNG)
+![](https://1.bp.blogspot.com/-YlfMsyH5kBQ/Xv7FZJt0ofI/AAAAAAAAAG0/RzEJF1h20qYgMBZFxNw9jMbnOi-QYGU3gCK4BGAsYHg/w781-h413/Captura_1.PNG)
 
 
 ##  Alcance
