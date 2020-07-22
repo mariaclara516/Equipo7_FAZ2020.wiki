@@ -11,6 +11,10 @@ Terrícolas ayudara a que la calidad del medio ambiente mejore en la ciudad de M
 
 Terrícolas es una organización con fines sociales fundamentales en defensa y protección del medio ambiente, donde se realizaran salidas de recogidas con voluntarios que quieran participar en la limpieza de una zona afectada de la ciudad de Medellín, es una plataforma  móvil que beneficia a nuestra comunidad y el ecosistema donde cada persona podrá interactuar y poner su granito de arena para hacer del mundo un lugar mejor.
 
+## Tabla de visión
+
+![](https://1.bp.blogspot.com/-a44mDQDbrYQ/XxhLUWrrfGI/AAAAAAAAAJw/qw36QelSuH0xA0Ak48zIlI6msdSkW843QCLcBGAsYHQ/w500-h464/Identificaci%25C3%25B3n%2B.png)
+
 ## Alcance
 
 La aplicación móvil “TERRICOLAS” será para el cuidado del medio ambiente en la cual las personas puedan interactuar activamente, Creando comunidades de apoyo donde se realizarán salidas de recogidas para ir a una zona afectada de Medellín donde se retiraran las basuras, escombros o desechos. Las jornadas de recogida se harán varias veces al mes de tal manera que la aplicación notificará el día, el punto de encuentro y donde se hará la limpieza.
@@ -33,9 +37,6 @@ la ciudad más afectada de Colombia ha sido Medellín que es considerada la ciud
 
 ![](https://1.bp.blogspot.com/-1V_frrJHKrE/Xv7d92ehHHI/AAAAAAAAAHo/8qQ2oQjq-38bwP41cUqSBz0sNynfrsyoQCK4BGAsYHg/w976-h369/Captura_2.PNG)
 
-## Tabla identificación de interesados
-
-![](https://1.bp.blogspot.com/-a44mDQDbrYQ/XxhLUWrrfGI/AAAAAAAAAJw/qw36QelSuH0xA0Ak48zIlI6msdSkW843QCLcBGAsYHQ/w500-h464/Identificaci%25C3%25B3n%2B.png)
 
 ## Validación
 
