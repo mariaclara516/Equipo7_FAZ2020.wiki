@@ -5,10 +5,8 @@
 
 ## Descripción del problema
 
-En los últimos años la contaminación ha incrementado potencialmente gracias a las diferentes actividades creadas por el hombre, como; tala excesiva de árboles, uso excesivo de vehículos u otros tipos de transportes y la combustión de fósiles… entro otros. 
-La ciudad más afectada de Colombia ha sido Medellín que no es solo la cuidad más automotora de país sino de todo Latinoamérica, se estima que de 1.000 habitantes 343 personas utilizan carros y motos, pero las cifra puede variar dependiendo de la zona en la que nos encontremos.
-Como consecuencia hay problemas de salud, contaminación de la fauna y la flora, problemas de clima y debilitamiento de la capa de ozono.
-
+En los últimos años la contaminación ha incrementado potencialmente, gracias a las diferentes actividades creadas por el hombre, como; tala excesiva de árboles, combustión de fósiles, uso excesivo de vehículos u otros tipos de transportes … entro otros.
+la ciudad más afectada de Colombia ha sido Medellín que es considerada la ciudad del país con el mejor sistema de transporte público, sostenible con el medioambiente. Según un informe de la Organización Mundial de la Salud (OMS), Medellín es la novena ciudad más contaminada en Latinoamérica, 
 
 ## Identificación de interesados 
 
