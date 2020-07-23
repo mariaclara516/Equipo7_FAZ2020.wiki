@@ -24,3 +24,7 @@
 -Su ingreso será exitoso cuando el usuario cumpla con todos los requisitos de ingreso y poder tener acceso a la geolocalización donde se le darán los niveles de contaminación en la zona en la que se encuentre.
 
 
+## Mapa historias de usuario.
+
+![](https://1.bp.blogspot.com/-z_-p_lIdEHk/Xxm0lkc3FEI/AAAAAAAAAKQ/CRPsHRIdkcwp-SyWSdGMprGZvBeE2JZkgCLcBGAsYHQ/w500-h324/Historia.png)
+
