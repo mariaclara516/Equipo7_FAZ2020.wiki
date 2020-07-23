@@ -26,5 +26,5 @@
 
 ## Mapa historias de usuario.
 
-![](https://1.bp.blogspot.com/-z_-p_lIdEHk/Xxm0lkc3FEI/AAAAAAAAAKQ/CRPsHRIdkcwp-SyWSdGMprGZvBeE2JZkgCLcBGAsYHQ/w500-h324/Historia.png)
+![](https://1.bp.blogspot.com/-z_-p_lIdEHk/Xxm0lkc3FEI/AAAAAAAAAKQ/CRPsHRIdkcwp-SyWSdGMprGZvBeE2JZkgCLcBGAsYHQ/w781-h506/Historia.png)
 
