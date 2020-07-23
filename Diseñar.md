@@ -10,3 +10,17 @@
 
 -Como usuario nuevo de la aplicación móvil – requiero ver un mapa que me indique el nivel de contaminación de la zona en la que me encuentre-para tener un registro del nivel de contaminación-.
 
+
+## Criterios de aceptación.
+
+-El registro será exitoso cuando el usuario ingrese todos los datos de manera correcta, sus datos serán validados y se le dará una bienvenida.
+
+-Su ingreso será exitoso cuando el usuario cumpla con todos los requisitos de ingreso y poder tener acceso a todas sus funciones.
+
+-El registro será incorrecto cuando el usuario ingrese sus datos de manera incompleta y no concreta, se le volverá a solicitar el ingreso.
+
+-Si el usuario es validado y sus datos han sido guardados correctamente podrá tener acceso a toda la información.
+
+-Su ingreso será exitoso cuando el usuario cumpla con todos los requisitos de ingreso y poder tener acceso a la geolocalización donde se le darán los niveles de contaminación en la zona en la que se encuentre.
+
+
