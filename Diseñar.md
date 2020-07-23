@@ -10,6 +10,7 @@
 
 
 
+
 ## Historias de usuario.
 
 -Como un usuario nuevo en la aplicación móvil- requiero ingresar mis datos móviles – para ser un usuario válido del usuario-.
@@ -21,6 +22,8 @@
 -Como un usuario válido en la aplicación móvil- requiero tener acceso a toda la información – para tener un mayor aprendizaje y estar informado del medio ambiente-.
 
 -Como usuario nuevo de la aplicación móvil – requiero ver un mapa que me indique el nivel de contaminación de la zona en la que me encuentre-para tener un registro del nivel de contaminación-.
+
+
 
 
 ## Criterios de aceptación.
