@@ -1,3 +1,10 @@
+## Prototipos sucios.
+
+![](https://1.bp.blogspot.com/-YAsBUPGulM8/Xxm1vfJgXKI/AAAAAAAAAKc/Lx4C5HeZnDAv8eTugVdsxdj_ILzSNXZxACLcBGAsYHQ/s320/Captura_1.png)
+
+
+
+
 ## Historias de usuario.
 
 -Como un usuario nuevo en la aplicación móvil- requiero ingresar mis datos móviles – para ser un usuario válido del usuario-.
