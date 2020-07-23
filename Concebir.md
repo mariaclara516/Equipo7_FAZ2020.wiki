@@ -11,6 +11,8 @@ la ciudad más afectada de Colombia ha sido Medellín que es considerada la ciud
 
 ![](https://1.bp.blogspot.com/-1V_frrJHKrE/Xv7d92ehHHI/AAAAAAAAAHo/8qQ2oQjq-38bwP41cUqSBz0sNynfrsyoQCK4BGAsYHg/w976-h369/Captura_2.PNG)
 
+![](https://1.bp.blogspot.com/-ZWBo8ZOECxg/Xxm5vb9rc4I/AAAAAAAAAL8/8x0lBW7sBAkLGySD-R6mdwq8BEO4zDDFACLcBGAsYHQ/w500-h249/1_Historia.png)
+
 
 ## Visión
 
