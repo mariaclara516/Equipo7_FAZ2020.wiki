@@ -13,7 +13,7 @@
 
 ## Historias de usuario.
 
--Como un usuario nuevo en la aplicación móvil- requiero ingresar mis datos móviles – para ser un usuario válido del usuario-.
+-Como un usuario nuevo en la aplicación móvil- requiero ingresar mis datos personales – para ser un usuario válido en la aplicación-.
 
 -Como un usuario registrado en la aplicación móvil- requiero ingresar en la aplicación- para utilizar todas sus funcionalidades-.
 
