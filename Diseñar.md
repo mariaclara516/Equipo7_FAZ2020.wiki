@@ -8,7 +8,7 @@
 
 -Como un usuario nuevo en la aplicación móvil- requiero ingresar mis datos personales – para ser un usuario válido en la aplicación-.
 
-# 1 Criterio de aceptación.
+###  1 Criterio de aceptación.
 
 -El registro será exitoso cuando el usuario ingrese todos los datos de manera correcta, sus datos serán validados y se le dará una bienvenida.
 
