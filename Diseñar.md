@@ -17,7 +17,7 @@
 
 -Como un usuario registrado en la aplicación móvil- requiero ingresar en la aplicación- para utilizar todas sus funcionalidades-.
 
-# 2 Criterio de aceptación.
+###  2 Criterio de aceptación.
 
 -la validación de usuario sera exitosa y se permitirá a individuo utilizar todas las funcionalidades de la app de forma sencilla y rápida, para un mejor uso.
 
