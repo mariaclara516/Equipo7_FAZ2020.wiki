@@ -51,5 +51,5 @@
 
 ##  Mapa historias de usuario.
 
-![](https://1.bp.blogspot.com/-z_-p_lIdEHk/Xxm0lkc3FEI/AAAAAAAAAKQ/CRPsHRIdkcwp-SyWSdGMprGZvBeE2JZkgCLcBGAsYHQ/w781-h506/Historia.png)
+![](https://1.bp.blogspot.com/-QOB23TD1miM/XzPnf7Yqf-I/AAAAAAAAANE/2sZSNgu0jMcB__NYv7oYCd82mMA1vXkdgCLcBGAsYHQ/w800-h359/Captura_4.PNG)
 
