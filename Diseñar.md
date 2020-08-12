@@ -24,11 +24,11 @@
 
 ### 3 Historia de usuario.
 
--Como un usuario registrado en la aplicación móvil- requiero ingresar para interactuar con la aplicación-  para ayudar a disminuir la contaminación ambiental-.
+-Como un usuario registrado en la aplicación móvil- requiero ingresar e interactuar con la aplicación-  para ayudar a disminuir la contaminación ambiental-.
 
 ### 3 Criterio de aceptación.
 
--El registro será incorrecto cuando el usuario ingrese sus datos de manera incompleta y no concreta, se le volverá a solicitar el ingreso.
+-El registro será incorrecto cuando el usuario ingrese sus datos de manera incompleta y no concreta, se le volverá a solicitar los datos.
 
 
 ### 4 Historia de usuario.
@@ -42,7 +42,7 @@
 
 ### 5 Historia de usuario.
 
--Como usuario nuevo de la aplicación móvil – requiero ver un mapa que me indique el nivel de contaminación de la zona en la que me encuentre-para tener un registro del nivel de contaminación-.
+-Como usuario nuevo de la aplicación móvil – requiero ver un mapa que me indique el nivel de contaminación de la zona en la que me encuentre-para tener un registro de mi actividad-.
 
 ###  5 Criterios de aceptación.
 
