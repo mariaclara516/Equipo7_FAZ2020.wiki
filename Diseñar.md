@@ -1,13 +1,6 @@
 ## Prototipos sucios.
 
-![](https://1.bp.blogspot.com/-YAsBUPGulM8/Xxm1vfJgXKI/AAAAAAAAAKc/Lx4C5HeZnDAv8eTugVdsxdj_ILzSNXZxACLcBGAsYHQ/s320/Captura_1.png) ![](https://1.bp.blogspot.com/-tOikvxD1Yiw/Xxm13lAF4bI/AAAAAAAAAKg/EsWo24lMEeYMwl_j_9l3P6bW_z92B3pVgCLcBGAsYHQ/s320/Captura_2.png) ![](https://1.bp.blogspot.com/-6m-kpxBDIZY/Xxm16xkkwoI/AAAAAAAAAKk/JY34jqKvs8czcQsKOaWO89hhO_xatiR6gCLcBGAsYHQ/s320/Captura_10.png)
-
-![](https://1.bp.blogspot.com/-Tju_pElnPWA/Xxm2BMlcsqI/AAAAAAAAAK0/vvYLZDoj3IAJT9srjZrj9EUZfpoMuZY8wCLcBGAsYHQ/s320/Captura_3.png) ![](https://1.bp.blogspot.com/-egrdeMIEsRk/Xxm2A804AYI/AAAAAAAAAKs/9mdCseyZ3XYq7CutCxNL9ajXhnyumQYjQCLcBGAsYHQ/s320/Captura_4.png) ![](https://1.bp.blogspot.com/-mYp2V7Aegv8/Xxm2A1NmP0I/AAAAAAAAAKw/lOwAt59gOmgJG4yDwar9a_rl1-n9ImFhgCLcBGAsYHQ/s320/Captura_5.png)
-
-![](https://1.bp.blogspot.com/-eZVlwMTTI1E/Xxm2BYmHYtI/AAAAAAAAAK4/EI-lrBU3J_U-UKPPnyeiKdBs3f4Y81exgCLcBGAsYHQ/s320/Captura_6.png) ![](https://1.bp.blogspot.com/-IBIAJfQ4WdE/Xxm2BxvTncI/AAAAAAAAAK8/7ApFOcAei2EfkdRFQj2cC94lDPs68T-wwCLcBGAsYHQ/s320/Captura_7.png) ![](https://1.bp.blogspot.com/-4R5QdI59Ry4/Xxm2B3KLYRI/AAAAAAAAALA/e3dGKgZyh4kuTIIcIN9cL-wseNE4wvkdwCLcBGAsYHQ/s320/Captura_8.png)
-
-![](https://1.bp.blogspot.com/-5Ls0o6fmVVE/Xxm2CHIkKnI/AAAAAAAAALE/HpAsgjxlOc8Lml5Rvi94C1OG4lYvi9GtwCLcBGAsYHQ/s320/Captura_9.png)
-
+[ https://marvelapp.com/prototype/1298e1j9/screen/71774408]( https://marvelapp.com/prototype/1298e1j9/screen/71774408)
 
 
 
