@@ -18,7 +18,7 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ## Cronograma
 
-![](https://1.bp.blogspot.com/-JAhYMk_xqu0/Xz0wIk1pycI/AAAAAAAAANs/YEfTBcZIde4A9oGOFAQHaf36I0nuSTUygCLcBGAsYHQ/w1000-h335/Cronograma.PNG)
+![](https://1.bp.blogspot.com/-JAhYMk_xqu0/Xz0wIk1pycI/AAAAAAAAANs/YEfTBcZIde4A9oGOFAQHaf36I0nuSTUygCLcBGAsYHQ/w1000-h335/Cronograma.PNG) ![](https://1.bp.blogspot.com/-lq8cpwzyKg8/Xz0wjm4AQlI/AAAAAAAAAOY/ZjLU3OERoX83BjknfV0DognBU7JHJur_ACLcBGAsYHQ/w168-h328/Captura_6.PNG)![](https://1.bp.blogspot.com/-C5X9pQ0lOnI/Xz0wj3pZJPI/AAAAAAAAAOc/wRoU1Y-yuUs5QpySOSEp9dNFN2rFOmgsACLcBGAsYHQ/w168-h328/Captura_7.PNG)
 
 
 ## Prototipos de baja fidelidad
