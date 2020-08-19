@@ -1,3 +1,12 @@
+## Definición del problema
+
+
+
+
+
+
+
+
 ## Prototipos sucios.
 
 [ https://marvelapp.com/prototype/1298e1j9/screen/71774408]( https://marvelapp.com/prototype/1298e1j9/screen/71774408)
