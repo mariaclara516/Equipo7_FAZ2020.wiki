@@ -33,11 +33,9 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ![](https://1.bp.blogspot.com/-LAoxI26MLlQ/Xz0wjPU46wI/AAAAAAAAAOQ/G9GRW4k8TI41xnVhfiosUVN1tEkh6myQwCLcBGAsYHQ/w164-h328/Captura_17.PNG)
 
-## Prototipos sucios.
+## Prototipos de alta fidelidad.
 
 [ https://marvelapp.com/prototype/1298e1j9/screen/71774408]( https://marvelapp.com/prototype/1298e1j9/screen/71774408)
-
-
 
 
 ###  1 Historia de usuario.
