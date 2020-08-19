@@ -16,8 +16,14 @@ Se realizarán salidas de recogidas con los voluntarios que quieran participar e
 Se detectarán los problemas y se darán soluciones donde las comunidades podrán ponerlas en práctica.
 
 
+## Cronograma
+
+![](https://1.bp.blogspot.com/-JAhYMk_xqu0/Xz0wIk1pycI/AAAAAAAAANs/YEfTBcZIde4A9oGOFAQHaf36I0nuSTUygCLcBGAsYHQ/w1000-h335/Cronograma.PNG)
 
 
+## Prototipos de baja fidelidad
+
+![](https://1.bp.blogspot.com/-q2s3ATpTbK8/Xz0wjc0pbvI/AAAAAAAAAOU/UDNZJ6ivD0w67nDU4hFcPMU5hQIaiaNXQCLcBGAsYHQ/s640/Captura_5.PNG)
 
 
 
