@@ -25,6 +25,14 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ![](https://1.bp.blogspot.com/-q2s3ATpTbK8/Xz0wjc0pbvI/AAAAAAAAAOU/UDNZJ6ivD0w67nDU4hFcPMU5hQIaiaNXQCLcBGAsYHQ/w168-h328/Captura_5.PNG) ![](https://1.bp.blogspot.com/-lq8cpwzyKg8/Xz0wjm4AQlI/AAAAAAAAAOY/ZjLU3OERoX83BjknfV0DognBU7JHJur_ACLcBGAsYHQ/w168-h328/Captura_6.PNG)![](https://1.bp.blogspot.com/-C5X9pQ0lOnI/Xz0wj3pZJPI/AAAAAAAAAOc/wRoU1Y-yuUs5QpySOSEp9dNFN2rFOmgsACLcBGAsYHQ/w168-h328/Captura_7.PNG)
 
+![](https://1.bp.blogspot.com/-9lBirvy1tmA/Xz0wkEWvTHI/AAAAAAAAAOg/orOJ7YeY1gA8Rd6wDtO8y5NcnNoi7VfJwCLcBGAsYHQ/w168-h328/Captura_8.PNG) ![](https://1.bp.blogspot.com/-w8m66wQDUlI/Xz0wkYcOTFI/AAAAAAAAAOk/uIHs5ETbdTgj_AoHw5PplL5dqf-bxEJewCLcBGAsYHQ/w167-h328/Captura_9.PNG) ![](https://1.bp.blogspot.com/-aePNNdT87Fw/Xz0wiFVz0AI/AAAAAAAAAN4/S7xoNs-2raE8ZINdG7WazHAfvYSn-vo-QCLcBGAsYHQ/w169-h328/Captura_10.PNG)
+
+![](https://1.bp.blogspot.com/-S-EqOi1Wklc/Xz0wiIAGzXI/AAAAAAAAAN0/hwHPNeifn4ghbfRoOmwcQZqxj145AgjCgCLcBGAsYHQ/w166-h328/Captura_11.PNG) ![](https://1.bp.blogspot.com/-yNOwyznCxVc/Xz0wiH5BaMI/AAAAAAAAAN8/p8avFGTE8ngNNTihCXU2uPNZVCHWRlh8QCLcBGAsYHQ/w170-h328/Captura_12.PNG)![](https://1.bp.blogspot.com/-60rbQruN4aU/Xz0wi-MsEdI/AAAAAAAAAOA/zkKRNM7I7HI0qbRZYf2Gu1xqAwvfeM4dQCLcBGAsYHQ/w170-h328/Captura_13.PNG)
+
+![](https://1.bp.blogspot.com/-HIisv0Hik0o/Xz0wi6pE95I/AAAAAAAAAOI/-m1Nc6PX_0o6dumTHG1Z5zC9_zF585M2ACLcBGAsYHQ/w169-h328/Captura_14.PNG) ![](https://1.bp.blogspot.com/-wn8hNzV2BIg/Xz0wi4rRT-I/AAAAAAAAAOE/jwgvYZhcsYMx8LJEQjxH_TvcuIjzYyo9gCLcBGAsYHQ/w163-h328/Captura_15.PNG)![](https://1.bp.blogspot.com/-OjqZa8qXBFM/Xz0wjH-hS8I/AAAAAAAAAOM/fx_HK83uILwqyGbKXcCy1GgRccBWkNP3QCLcBGAsYHQ/w163-h328/Captura_16.PNG)
+
+![](https://1.bp.blogspot.com/-LAoxI26MLlQ/Xz0wjPU46wI/AAAAAAAAAOQ/G9GRW4k8TI41xnVhfiosUVN1tEkh6myQwCLcBGAsYHQ/w164-h328/Captura_17.PNG)
+
 ## Prototipos sucios.
 
 [ https://marvelapp.com/prototype/1298e1j9/screen/71774408]( https://marvelapp.com/prototype/1298e1j9/screen/71774408)
