@@ -23,9 +23,7 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ## Prototipos de baja fidelidad
 
-![](https://1.bp.blogspot.com/-q2s3ATpTbK8/Xz0wjc0pbvI/AAAAAAAAAOU/UDNZJ6ivD0w67nDU4hFcPMU5hQIaiaNXQCLcBGAsYHQ/s640/Captura_5.PNG)
-
-
+![](https://1.bp.blogspot.com/-q2s3ATpTbK8/Xz0wjc0pbvI/AAAAAAAAAOU/UDNZJ6ivD0w67nDU4hFcPMU5hQIaiaNXQCLcBGAsYHQ/w168-h328/Captura_5.PNG)
 
 ## Prototipos sucios.
 
