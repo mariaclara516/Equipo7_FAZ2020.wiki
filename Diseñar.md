@@ -85,5 +85,4 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ##  Mapa historias de usuario.
 
-![](https://1.bp.blogspot.com/-QOB23TD1miM/XzPnf7Yqf-I/AAAAAAAAANE/2sZSNgu0jMcB__NYv7oYCd82mMA1vXkdgCLcBGAsYHQ/w800-h359/Captura_4.PNG)
-
+![](https://1.bp.blogspot.com/-tYxXkkQYpaE/Xz1CPhxvXcI/AAAAAAAAAPE/JVdbt7wLWG8PtHYoPIN3L5fmTaM5RmBuwCLcBGAsYHQ/w800-h470/Captura_.PNG)
