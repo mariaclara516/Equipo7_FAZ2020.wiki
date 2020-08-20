@@ -1,24 +1,3 @@
-## Definición del problema
-
-En los últimos años la contaminación ha incrementado potencialmente, gracias a las diferentes actividades creadas por el hombre, como; tala excesiva de árboles, combustión de fósiles, uso excesivo de vehículos u otros tipos de transportes … entro otros. la ciudad más afectada de Colombia ha sido Medellín que es considerada la ciudad del país con el mejor sistema de transporte público, sostenible con el medio ambiente. Según un informe de la Organización Mundial de la Salud (OMS), Medellín es la novena ciudad más contaminada en Latino américa.
-
-
-## Alcance
-
-La aplicación móvil “TERRÍCOLAS” será para el cuidado del medio ambiente en la cual las personas puedan interactuar activamente, Creando comunidades de apoyo donde se realizarán salidas de recogidas para ir a una zona afectada de Medellín donde se retiraran las basuras, escombros o desechos. Las jornadas de recogidas se harán varias veces al mes de tal manera que la aplicación notificara el día, el punto de encuentro y donde se hará la limpieza.
-El usuario tendrá su propio perfil donde estará su información más importante,  se darán noticias ambientales, se indicará el progreso que hemos tenido, se brindaran tips y consejos verdes, se tendrá una geolocalización y se medirá el nivel de contaminación donde te encuentres. 
-
-
-## Objetivo General
-
-Terrícolas será una aplicación creada para ayudar y disminuir la contaminación ambiental, donde cada persona podrá expresar sus conocimientos y habilidades, motivando y transformando el mundo un lugar mejor.
-Se realizarán salidas de recogidas con los voluntarios que quieran participar en el proceso de limpieza de algunas de las zonas con más acumulación de escombros o desechos. Se te brindara una geolocalización donde se te mostrara con puntos rojos las zonas más afectadas y con puntos verdes las zonas más limpias de la cuidad.
-Se detectarán los problemas y se darán soluciones donde las comunidades podrán ponerlas en práctica.
-
-
-## Cronograma
-
-![](https://1.bp.blogspot.com/-JAhYMk_xqu0/Xz0wIk1pycI/AAAAAAAAANs/YEfTBcZIde4A9oGOFAQHaf36I0nuSTUygCLcBGAsYHQ/w1000-h335/Cronograma.PNG) 
 
 
 ## Prototipos de baja fidelidad
