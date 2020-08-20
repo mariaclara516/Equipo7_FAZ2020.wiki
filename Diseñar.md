@@ -35,7 +35,7 @@ Se detectarán los problemas y se darán soluciones donde las comunidades podrá
 
 ## Prototipos de alta fidelidad.
 
-[ https://marvelapp.com/prototype/1298e1j9/screen/71774408]( https://marvelapp.com/prototype/1298e1j9/screen/71774408)
+[kkk](https://marvelapp.com/prototype/f10c3f4/screen/72123078)
 
 
 ###  1 Historia de usuario.
