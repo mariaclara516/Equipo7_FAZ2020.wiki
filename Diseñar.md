@@ -60,6 +60,11 @@
 
 -Su ingreso será exitoso cuando el usuario cumpla con todos los requisitos de ingreso y poder tener acceso a la geolocalización donde se le darán los niveles de contaminación en la zona en la que se encuentre.
 
+## Flujo de tareas.
+
+![https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w800-h358/0.PNG](https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w800-h358/0.PNG)
+
+![https://1.bp.blogspot.com/-g5AN2lwL9q4/Xz8vjj5avhI/AAAAAAAAAPY/ycXjL3upOR0L4y60OEg-ir4iFGDIbaQXgCLcBGAsYHQ/s640/0_3.PNG](https://1.bp.blogspot.com/-g5AN2lwL9q4/Xz8vjj5avhI/AAAAAAAAAPY/ycXjL3upOR0L4y60OEg-ir4iFGDIbaQXgCLcBGAsYHQ/s640/0_3.PNG)
 
 ##  Mapa historias de usuario.
 
