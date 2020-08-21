@@ -69,6 +69,7 @@
 
 ![](https://1.bp.blogspot.com/-UF1ur85Wq8I/Xz84XXiZulI/AAAAAAAAARw/JrTgeU9UF84ngJ197zxKpKMjSanY7BAvACLcBGAsYHQ/w800-h474/0_1.PNG)
 ![](https://1.bp.blogspot.com/-gu-QgX6w8_g/Xz84SIP9WiI/AAAAAAAAARs/Rn1lHwrX2IIufbsPy57GOmQdcpG3Y979QCLcBGAsYHQ/w800-h491/y.PNG)
+![](https://1.bp.blogspot.com/-IsXCc0kt0yI/Xz89jKdxESI/AAAAAAAAASI/L1kIENNbn_Yw9S_KPxBZxXIa9Xv_27XuQCLcBGAsYHQ/w800-h536/m.PNG)
 
 ## Cuadro de objetos
 
