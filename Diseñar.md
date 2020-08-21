@@ -66,6 +66,9 @@
 
 ![https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG](https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG)
 
+## Cuadro de objetos
+
+
 ##  Mapa historias de usuario.
 
 ![](https://1.bp.blogspot.com/-tYxXkkQYpaE/Xz1CPhxvXcI/AAAAAAAAAPE/JVdbt7wLWG8PtHYoPIN3L5fmTaM5RmBuwCLcBGAsYHQ/w800-h470/Captura_.PNG)
