@@ -67,7 +67,7 @@
 
 ## Flujo de tareas.
 
-![](https://1.bp.blogspot.com/-wKFz8ZmDA2g/Xz83DhOr9AI/AAAAAAAAARg/etEpIW1OTUIGAoUOslyiQzpzkfmTBRdWgCLcBGAsYHQ/w1954-h663/0.PNG)
+![](https://1.bp.blogspot.com/-wKFz8ZmDA2g/Xz83DhOr9AI/AAAAAAAAARg/etEpIW1OTUIGAoUOslyiQzpzkfmTBRdWgCLcBGAsYHQ/w2443-h829/0.PNG)
 ![https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG](https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG)
 
 ## Cuadro de objetos
