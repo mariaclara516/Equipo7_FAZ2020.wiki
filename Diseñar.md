@@ -62,9 +62,9 @@
 
 ## Flujo de tareas.
 
-![https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w800-h358/0.PNG](https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w800-h358/0.PNG)
+![https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w1000-h448/0.PNG](https://1.bp.blogspot.com/-tHpo1kWoAKM/Xz8vZFv8A5I/AAAAAAAAAPU/AEvvIqYClEMwFeW_RXz6hosw1HZOIFGPQCLcBGAsYHQ/w1000-h448/0.PNG)
 
-![https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/s640/00.PNG](https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/s640/00.PNG)
+![https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG](https://1.bp.blogspot.com/-9A9qV7nbsAg/Xz8yY_9FZmI/AAAAAAAAAPk/tkrjU3VRhNw6bejrJWsdZc9tvwvGfgb2QCLcBGAsYHQ/w800-h440/00.PNG)
 
 ##  Mapa historias de usuario.
 
