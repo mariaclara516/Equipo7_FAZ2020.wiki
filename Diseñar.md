@@ -83,7 +83,7 @@
 
 ## Validación 1
 
-![](https://1.bp.blogspot.com/-MFxQixnAVt8/XxhFDFGhSBI/AAAAAAAAAJc/yGd2UT5E-z0529GvMKj-THAjc5UcDxqQACLcBGAsYHQ/w555-h625/Validacion_1.png)
+![](https://1.bp.blogspot.com/-MFxQixnAVt8/XxhFDFGhSBI/AAAAAAAAAJc/yGd2UT5E-z0529GvMKj-THAjc5UcDxqQACLcBGAsYHQ/w444-h500/Validacion_1.png)
 
 
 ## Validación 2
