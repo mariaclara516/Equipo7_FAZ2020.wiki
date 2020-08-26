@@ -73,6 +73,8 @@
 
 ## Cuadro de objetos
 
+![](https://1.bp.blogspot.com/-dSQ_YUrQym0/X0YK2FoDUDI/AAAAAAAAASY/2tCq4SiWngEZEMeHvptN3XLp37jkWVRmACLcBGAsYHQ/s0/Cuadro_Objetos.PNG)
+
 
 ##  Mapa historias de usuario.
 
