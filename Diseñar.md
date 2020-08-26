@@ -79,3 +79,13 @@
 ##  Mapa historias de usuario.
 
 ![](https://1.bp.blogspot.com/-tYxXkkQYpaE/Xz1CPhxvXcI/AAAAAAAAAPE/JVdbt7wLWG8PtHYoPIN3L5fmTaM5RmBuwCLcBGAsYHQ/w800-h470/Captura_.PNG)
+
+
+## Validación 1
+
+![](https://1.bp.blogspot.com/-MFxQixnAVt8/XxhFDFGhSBI/AAAAAAAAAJc/yGd2UT5E-z0529GvMKj-THAjc5UcDxqQACLcBGAsYHQ/w555-h625/Validacion_1.png)
+
+
+## Validación 2
+
+![](https://1.bp.blogspot.com/-Bas3qk1StXg/X0YL3GfIA1I/AAAAAAAAASg/NiP2LOpNYGgTxLiBSFbK4oHFP0tdpxMcwCLcBGAsYHQ/w800-h301/Validaci%25C3%25B3n_2.PNG)
