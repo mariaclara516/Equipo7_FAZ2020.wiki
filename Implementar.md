@@ -1,1 +1,1 @@
-.
+# Modelo Entidad Relación.
